@@ -62,6 +62,7 @@ ComplyAI provides informational assistance only and does not constitute legal ad
 ## Author
 
 Zinhle Yolanda Mthabeni
+
 AI Skills Accelerator Programme
 
 ## Application Preview
